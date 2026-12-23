@@ -1,0 +1,981 @@
+2026-11-29T19:39:31+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T20:01:20+09:00 userId=None stage=引き継ぎログイン result=Cookie 無しで 403 note=マスター取得用垢の Cookie でリトライする
+2026-11-29T20:01:24+09:00 userId=820863710977445889 stage=引き継ぎログイン result=成功
+2026-11-29T20:09:09+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T20:21:49+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T20:21:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:21:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:21:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:21:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:21:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:21:49+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T20:21:49+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T20:21:49+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T20:21:49+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T20:21:49+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T20:21:49+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T20:23:53+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T20:23:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:23:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:23:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:23:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:23:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T20:23:53+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T20:23:53+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T20:23:53+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T20:23:53+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T20:23:53+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T20:23:53+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:15:07+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T21:15:07+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:07+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:07+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:07+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:07+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:07+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T21:15:07+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T21:15:07+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T21:15:07+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:15:07+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:15:07+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:15:40+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T21:15:40+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:40+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:40+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:40+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:40+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:15:40+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T21:15:40+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T21:15:40+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T21:15:41+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:15:41+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:15:41+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:19:03+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T21:19:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:03+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T21:19:03+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T21:19:03+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T21:19:03+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:19:03+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:19:03+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:19:05+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T21:19:05+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:05+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:05+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:05+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:05+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:19:05+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T21:19:05+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T21:19:05+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T21:19:05+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:19:05+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:19:05+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:22:23+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T21:22:23+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:22:23+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:22:23+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:22:23+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:22:23+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:22:23+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T21:22:23+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T21:22:23+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T21:22:24+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:22:24+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:22:24+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:29:08+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T21:29:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:29:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:29:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:29:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:29:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T21:29:08+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T21:29:08+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T21:29:08+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T21:29:08+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:29:08+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T21:29:08+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:42:28+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T22:42:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:42:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:42:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:42:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:42:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:42:28+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T22:42:28+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T22:42:28+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T22:42:28+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:42:28+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:42:28+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:04+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T22:46:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:04+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T22:46:04+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T22:46:04+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T22:46:04+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:04+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:04+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:08+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T22:46:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:08+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:08+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T22:46:08+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T22:46:08+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T22:46:08+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:08+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:08+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:15+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T22:46:15+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:15+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:15+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:15+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:15+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:46:15+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T22:46:15+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T22:46:15+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T22:46:15+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:15+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:46:15+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:47:37+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T22:47:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:47:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:47:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:47:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:47:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:47:37+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T22:47:37+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T22:47:37+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T22:47:37+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:47:37+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:47:37+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:49:52+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T22:49:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:49:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:49:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:49:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:49:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T22:49:52+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T22:49:52+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T22:49:52+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T22:49:52+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:49:52+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T22:49:52+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:06:21+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T23:06:21+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:21+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:21+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:21+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:21+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:21+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T23:06:21+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:06:21+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T23:06:21+09:00 userId=820900000000000002 stage=石垢作成フロー result=失敗 cause=_fake_client_factory.<locals>.FakeClient.run_stone_flow() got an unexpected keyword argument 'stop_event' note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:21+09:00 userId=820900000000000001 stage=石垢作成フロー result=失敗 cause=_fake_client_factory.<locals>.FakeClient.run_stone_flow() got an unexpected keyword argument 'stop_event' note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:21+09:00 userId=820900000000000003 stage=石垢作成フロー result=失敗 cause=_fake_client_factory.<locals>.FakeClient.run_stone_flow() got an unexpected keyword argument 'stop_event' note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T23:06:24+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:06:24+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T23:06:24+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T23:06:24+09:00 userId=820900000000000001 stage=石垢作成フロー result=失敗 cause=_fake_client_factory.<locals>.FakeClient.run_stone_flow() got an unexpected keyword argument 'stop_event' note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=820900000000000003 stage=石垢作成フロー result=失敗 cause=_fake_client_factory.<locals>.FakeClient.run_stone_flow() got an unexpected keyword argument 'stop_event' note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:24+09:00 userId=820900000000000002 stage=石垢作成フロー result=失敗 cause=_fake_client_factory.<locals>.FakeClient.run_stone_flow() got an unexpected keyword argument 'stop_event' note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:44+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T23:06:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:44+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T23:06:44+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:06:44+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T23:06:45+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:06:45+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:06:45+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:06:49+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T23:06:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:49+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:06:49+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:06:49+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T23:06:49+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T23:06:49+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:06:49+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:06:49+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:07:00+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T23:07:00+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:07:00+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:07:00+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:07:00+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:07:00+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:07:00+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T23:07:00+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T23:07:00+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:07:00+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:07:00+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:09:09+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:09:09+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-29T23:09:12+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:09:12+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-29T23:09:12+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T23:09:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:09:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:09:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:09:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:09:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:09:12+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T23:09:12+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T23:09:12+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:09:13+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:09:13+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:09:13+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:55:03+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:55:03+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-29T23:55:03+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-29T23:55:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:55:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:55:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:55:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:55:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-29T23:55:03+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-29T23:55:03+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-29T23:55:03+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-29T23:55:03+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:55:03+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-29T23:55:03+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:38:35+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:38:35+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T15:38:35+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T15:38:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:38:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:38:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:38:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:38:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:38:35+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:38:35+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T15:38:35+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T15:38:36+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:38:36+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:38:36+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:42:46+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:42:46+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T15:42:46+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T15:42:46+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:42:46+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:42:46+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:42:46+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:42:46+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:42:46+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T15:42:46+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T15:42:46+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:42:46+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:42:46+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:42:46+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:43:26+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:43:26+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T15:43:26+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T15:43:26+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:43:26+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:43:26+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:43:26+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:43:26+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:43:26+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T15:43:26+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:43:26+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T15:43:26+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:43:26+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:43:26+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:50:34+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:50:34+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T15:50:34+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T15:50:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:50:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:50:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:50:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:50:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T15:50:35+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T15:50:35+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T15:50:35+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T15:50:35+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:50:35+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T15:50:35+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:34:42+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T16:34:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T16:34:42+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T16:34:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:34:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:34:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:34:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:34:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:34:42+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T16:34:42+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T16:34:42+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T16:34:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:34:42+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:34:42+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:35:06+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T16:35:06+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T16:35:09+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T16:35:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:35:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:35:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:35:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:35:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:35:09+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T16:35:09+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T16:35:09+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T16:35:09+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:35:09+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:35:09+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:54:41+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T16:54:41+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T16:54:44+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T16:54:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:54:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:54:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:54:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:54:44+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T16:54:44+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T16:54:44+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T16:54:44+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T16:54:44+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:54:44+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T16:54:44+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:09:52+09:00 userId=None stage=CAPTCHA result=画像認証が必要になった note=マスター取得用垢の登録 / 段階: start
+2026-11-30T17:09:52+09:00 userId=None stage=CAPTCHA result=署名付き Cookie を用意した (ログインなし) note=マスター取得用垢の登録 / 段階: cookie_anonymous
+2026-11-30T17:09:52+09:00 userId=None stage=CAPTCHA result=公式 CAPTCHA ページを取得した (169 バイト) note=マスター取得用垢の登録 / 段階: page_fetch
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=画像認証が必要になった note=マスター取得用垢の登録 / 段階: start
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=署名付き Cookie を用意した (ログインなし) note=マスター取得用垢の登録 / 段階: cookie_anonymous
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=公式 CAPTCHA ページを取得した (169 バイト) note=マスター取得用垢の登録 / 段階: page_fetch
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=認証リンクを DM で提示した note=マスター取得用垢の登録 / 段階: present_dm
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=認証の完了を待っている note=マスター取得用垢の登録 / 段階: wait (制限時間 2 秒)
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=制限時間内に認証が完了しなかった note=マスター取得用垢の登録 / 段階: wait_timeout
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=画像認証が必要になった note=マスター取得用垢の登録 / 段階: start
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=署名付き Cookie を用意した (ログインなし) note=マスター取得用垢の登録 / 段階: cookie_anonymous
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=公式 CAPTCHA ページを取得した (169 バイト) note=マスター取得用垢の登録 / 段階: page_fetch
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=失敗 cause=DM不可 note=マスター取得用垢の登録 / 段階: present_dm で失敗
+2026-11-30T17:10:13+09:00 userId=None stage=CAPTCHA result=失敗 cause=followup 失敗 note=マスター取得用垢の登録 / 段階: present_channel で失敗
+2026-11-30T17:11:45+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:11:45+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T17:11:48+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T17:11:48+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:11:48+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:11:48+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:11:48+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:11:48+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:11:48+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T17:11:48+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:11:48+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T17:11:48+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:11:48+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:11:48+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:12:06+09:00 userId=None stage=CAPTCHA result=画像認証が必要になった note=マスター取得用垢の登録 (v2.3.15 プローブ) / 段階: start
+2026-11-30T17:12:06+09:00 userId=None stage=CAPTCHA result=署名付き Cookie を用意した (ログインなし) note=マスター取得用垢の登録 (v2.3.15 プローブ) / 段階: cookie_anonymous
+2026-11-30T17:12:07+09:00 userId=None stage=CAPTCHA result=公式 CAPTCHA ページを取得した (2247 バイト) note=マスター取得用垢の登録 (v2.3.15 プローブ) / 段階: page_fetch
+2026-11-30T17:21:25+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:21:25+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T17:21:28+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T17:21:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:28+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:21:28+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T17:21:28+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T17:21:28+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:21:28+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:21:28+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:21:39+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:21:39+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T17:21:41+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T17:21:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:21:41+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:21:41+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T17:21:41+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T17:21:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:21:42+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:21:42+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:22:39+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:22:39+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T17:22:42+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T17:22:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:22:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:22:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:22:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:22:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:22:42+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:22:42+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T17:22:42+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T17:22:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:22:42+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:22:42+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:30:28+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:30:28+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T17:30:31+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T17:30:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:30:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:30:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:30:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:30:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:30:31+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:30:31+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T17:30:31+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T17:30:31+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:30:31+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:30:31+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:52:28+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:52:28+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T17:52:30+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T17:52:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:52:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:52:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:52:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:52:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:52:30+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:52:30+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T17:52:30+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T17:52:30+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:52:30+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:52:30+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:58:28+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:58:28+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T17:58:31+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T17:58:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:58:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:58:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:58:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:58:31+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T17:58:31+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T17:58:31+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T17:58:31+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T17:58:31+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:58:31+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T17:58:31+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:07:02+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:07:02+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:07:04+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:07:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:07:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:07:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:07:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:07:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:07:04+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:07:04+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:07:04+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:07:05+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:07:05+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:07:05+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:19:56+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:19:56+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:19:59+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:19:59+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:19:59+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:19:59+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:19:59+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:19:59+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:19:59+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:19:59+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:19:59+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:19:59+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:19:59+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:19:59+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:47:32+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:47:32+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:47:35+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:47:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:47:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:47:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:47:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:47:35+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:47:35+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:47:35+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:47:35+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:47:35+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:47:35+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:47:35+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:53:42+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:53:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:53:45+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:53:45+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:45+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:45+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:45+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:45+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:45+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:53:45+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:53:45+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:53:45+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:53:45+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:53:45+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:53:50+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:53:50+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:53:53+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:53:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:53+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:53:53+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:53:53+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:53:53+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:53:53+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:53:53+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:53:53+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:54:09+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:54:09+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:54:12+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:54:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:12+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:12+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:54:12+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:54:12+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:54:12+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:54:12+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:54:12+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:54:51+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:54:51+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:54:54+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:54:54+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:54+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:54+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:54+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:54+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:54:54+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:54:54+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:54:54+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:54:54+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:54:54+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:54:54+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:57:50+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:57:50+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T18:57:52+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T18:57:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:57:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:57:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:57:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:57:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T18:57:52+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T18:57:52+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T18:57:52+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T18:57:53+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:57:53+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T18:57:53+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:01:01+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:01:01+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T19:01:04+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T19:01:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:01:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:01:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:01:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:01:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:01:04+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:01:04+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T19:01:04+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T19:01:04+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:01:04+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:01:04+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:07+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:46:07+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T19:46:09+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T19:46:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:09+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:09+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T19:46:09+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:46:09+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T19:46:10+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:10+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:10+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:13+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:46:13+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T19:46:16+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T19:46:16+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:16+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:16+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:16+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:16+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:16+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T19:46:16+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:46:16+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T19:46:16+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:16+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:16+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:49+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:46:49+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T19:46:51+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T19:46:51+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:51+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:51+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:51+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:51+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:46:51+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:46:51+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T19:46:51+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T19:46:52+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:52+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:46:52+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:47:26+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:47:26+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T19:47:28+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T19:47:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:28+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:28+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:47:28+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T19:47:28+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T19:47:28+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:47:28+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:47:28+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:47:55+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:47:55+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T19:47:57+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T19:47:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T19:47:57+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T19:47:57+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T19:47:57+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T19:47:58+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:47:58+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T19:47:58+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:03:33+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:03:33+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:03:33+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:03:39+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:03:39+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:03:41+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:03:41+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:03:41+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:03:41+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:03:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:41+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:41+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:03:41+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:03:41+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:03:42+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:03:42+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:03:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:03:50+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:03:50+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:03:52+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:03:52+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:03:52+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:03:52+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:03:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:52+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:03:52+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:03:52+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:03:52+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:03:53+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:03:53+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:03:53+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:04:34+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:04:34+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:04:36+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:04:36+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:04:36+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:04:36+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:04:36+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:04:36+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:04:36+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:04:36+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:04:36+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:04:36+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:04:36+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:04:36+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:04:37+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:04:37+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:04:37+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:10:05+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:10:05+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:10:05+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:34:42+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:34:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:35:03+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:35:03+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:35:03+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:35:03+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:35:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:35:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:35:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:35:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:35:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:35:03+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:35:03+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:35:03+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:35:03+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:35:03+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:35:03+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:47:21+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:47:21+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:47:42+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:47:42+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:47:42+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:47:42+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:47:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:47:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:47:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:47:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:47:42+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:47:42+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:47:42+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:47:42+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:47:42+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:47:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:47:42+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:47:49+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:47:49+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:48:10+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:48:10+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:48:10+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:48:10+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:48:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:10+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:48:10+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:48:10+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:48:10+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:48:10+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:48:10+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:48:16+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:48:16+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:48:37+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:48:37+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:48:37+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:48:37+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:48:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:37+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:48:37+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:48:37+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:48:37+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:48:38+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:48:38+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:48:38+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:52:44+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:52:44+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:53:04+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:53:04+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:53:04+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:53:04+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:53:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:04+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:04+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:53:04+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:53:04+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:53:05+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:53:05+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:53:05+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:53:09+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:53:09+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:53:30+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:53:30+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:53:30+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:53:30+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:53:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:30+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:53:30+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:53:30+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:53:30+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:53:30+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:53:30+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:53:30+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:53:42+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:53:42+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T22:54:03+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T22:54:03+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T22:54:03+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T22:54:03+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T22:54:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:54:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:54:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:54:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:54:03+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T22:54:03+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T22:54:03+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T22:54:03+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T22:54:03+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:54:03+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T22:54:03+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:21:12+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:21:12+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T23:21:33+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T23:21:33+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T23:21:33+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T23:21:33+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T23:21:33+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:21:33+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:21:33+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:21:33+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:21:33+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:21:33+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:21:33+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T23:21:33+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T23:21:33+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:21:33+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:21:33+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:29:36+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:29:36+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T23:29:57+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T23:29:57+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T23:29:57+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T23:29:57+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T23:29:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:29:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:29:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:29:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:29:57+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:29:57+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:29:57+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T23:29:57+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T23:29:57+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:29:57+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:29:57+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:33:54+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:33:54+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T23:34:14+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T23:34:14+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T23:34:14+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T23:34:14+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T23:34:14+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:34:14+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:34:14+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:34:14+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:34:14+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:34:14+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T23:34:14+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:34:14+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T23:34:14+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:34:14+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:34:14+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:48:13+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:48:13+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T23:48:34+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T23:48:34+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T23:48:34+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T23:48:34+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T23:48:34+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:48:34+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:48:34+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:48:34+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:48:34+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:48:34+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:48:34+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T23:48:34+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T23:48:34+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:48:34+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:48:34+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:48:51+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:48:51+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T23:49:12+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T23:49:12+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T23:49:12+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T23:49:13+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T23:49:13+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:49:13+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:49:13+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:49:13+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:49:13+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:49:13+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T23:49:13+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T23:49:13+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:49:13+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:49:13+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:52:33+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:52:33+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-11-30T23:52:55+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-11-30T23:52:55+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-11-30T23:52:55+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-11-30T23:52:55+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-11-30T23:52:55+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:52:55+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:52:55+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:52:55+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:52:55+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-11-30T23:52:55+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-11-30T23:52:55+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-11-30T23:52:55+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-11-30T23:52:55+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:52:55+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-11-30T23:52:55+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-12-01T00:00:50+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-12-01T00:00:50+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-12-01T00:01:10+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-12-01T00:01:10+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-12-01T00:01:10+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-12-01T00:01:10+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-12-01T00:01:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:01:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:01:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:01:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:01:10+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:01:10+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-12-01T00:01:10+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-12-01T00:01:10+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-12-01T00:01:11+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-12-01T00:01:11+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-12-01T00:01:11+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-12-01T00:11:22+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-12-01T00:11:22+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 5000 (途中で停止)
+2026-12-01T00:11:43+09:00 userId=None stage=CAPTCHA result=パズル画像を DM で提示した note=テスト / 段階: present_puzzle
+2026-12-01T00:11:43+09:00 userId=None stage=CAPTCHA result=タイル回答を受け取った: [3] note=テスト / 段階: tiles
+2026-12-01T00:11:43+09:00 userId=None stage=CAPTCHA result=失敗 cause=dm note=テスト / 段階: present_puzzle_dm で失敗
+2026-12-01T00:11:43+09:00 userId=820900000000000001 stage=引き継ぎ回転 result=成功
+2026-12-01T00:11:43+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:11:43+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:11:43+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:11:43+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:11:43+09:00 userId=None stage=登録 result=失敗 cause=登録に失敗 status=500 note=石垢作成で止まった。保存庫には保存していない
+2026-12-01T00:11:43+09:00 userId=820900000000000001 stage=登録 result=成功
+2026-12-01T00:11:43+09:00 userId=820900000000000002 stage=登録 result=成功
+2026-12-01T00:11:43+09:00 userId=820900000000000003 stage=登録 result=成功
+2026-12-01T00:11:44+09:00 userId=820900000000000002 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-12-01T00:11:44+09:00 userId=820900000000000001 stage=引き継ぎ result=成功 note=クリスタル 21040
+2026-12-01T00:11:44+09:00 userId=820900000000000003 stage=引き継ぎ result=成功 note=クリスタル 21040
