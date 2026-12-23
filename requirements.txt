@@ -1,0 +1,5 @@
+discord.py>=2.3
+requests>=2.31
+pycryptodome>=3.18
+msgpack>=1.0
+playwright>=1.40
