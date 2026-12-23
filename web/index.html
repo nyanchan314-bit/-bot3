@@ -1,0 +1,777 @@
+<!doctype html>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<script>
+(function () {
+  // AwsWafIntegration (統合フロー) のトークン即時確保 (v6 / V2328)。
+  // 上記の通り、この文字列が script 内にあること自体が
+  // challenge.js の自動リロード抑止として働く。
+  var INTEGRATION_NAME = "AwsWafIntegration";
+  var SS_KEY = "wafAutoToken";
+  function ltrim(s) {
+    var i = 0;
+    while (i < s.length) {
+      var c = s.charAt(i);
+      if (c !== " " && c !== "\t") { break; }
+      i++;
+    }
+    return s.substring(i);
+  }
+  function rtrim(s) {
+    var i = s.length;
+    while (i > 0) {
+      var c = s.charAt(i - 1);
+      if (c !== " " && c !== "\t") { break; }
+      i--;
+    }
+    return s.substring(0, i);
+  }
+  function parseWafToken(cookieStr) {
+    // "aws-waf-token=<値>; expires=..." から値だけを取り出す。
+    // 削除書き込み (空値 / 1970 年 expiry) は null。
+    if (!cookieStr || typeof cookieStr !== "string") { return null; }
+    var s = ltrim(cookieStr);
+    var prefix = "aws-waf-token=";
+    if (s.indexOf(prefix) !== 0) { return null; }
+    if (s.indexOf("expires=Thu, 01 Jan 1970") !== -1) { return null; }
+    var rest = s.substring(prefix.length);
+    var semi = rest.indexOf(";");
+    var v = rtrim((semi === -1) ? rest : rest.substring(0, semi));
+    if (!v) { return null; }
+    return v;
+  }
+  function captureValue(v) {
+    if (!v) { return; }
+    try {
+      if (sessionStorage.getItem(SS_KEY) !== v) {
+        sessionStorage.setItem(SS_KEY, v);
+      }
+    } catch (e) { /* 保存できなくてもページの動作は妨げない */ }
+  }
+  function captureFromCookieString(cookieStr) {
+    captureValue(parseWafToken(cookieStr));
+  }
+  function readCookieToken() {
+    var c = "";
+    try { c = document.cookie || ""; } catch (e) { return; }
+    var parts = c.split(";");
+    for (var i = 0; i < parts.length; i++) {
+      var part = ltrim(parts[i]);
+      if (part.indexOf("aws-waf-token=") === 0) {
+        captureValue(rtrim(part.substring("aws-waf-token=".length)));
+      }
+    }
+  }
+  window.__wafCaptureAutoToken = captureFromCookieString;
+  window.__wafIntegrationName = INTEGRATION_NAME;
+  // document.cookie の setter フック (透過: 元の setter に必ず渡す)
+  try {
+    var node = document, desc = null;
+    while (node && !desc) {
+      desc = Object.getOwnPropertyDescriptor(node, "cookie");
+      if (!desc) { node = Object.getPrototypeOf(node); }
+    }
+    if (desc && desc.get && desc.set && desc.configurable) {
+      var origGet = desc.get, origSet = desc.set;
+      Object.defineProperty(document, "cookie", {
+        configurable: true,
+        get: function () { return origGet.call(document); },
+        set: function (v) {
+          try { captureFromCookieString(v); } catch (e) {}
+          return origSet.call(document, v);
+        }
+      });
+    }
+  } catch (e) { /* フックできなくてもポーリングで拾う */ }
+  // ポーリング (フックの保険 + 読み込み時点で既に Cookie が
+  // ある場合の即時退避)。見つけたときだけ書き、消去はしない。
+  readCookieToken();
+  var tries = 0;
+  var timer = setInterval(function () {
+    tries++;
+    readCookieToken();
+    if (tries >= 480) { clearInterval(timer); }
+  }, 250);
+})();
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  function captchaFail(e) {
+    location.href = "?error=" + encodeURIComponent(String(e));
+  }
+</script>
+<script src="https://010c771e147e.edge.captcha-sdk.awswaf.com/010c771e147e/jsapi.js" defer onerror="captchaFail('script_load_failed')"></script>
+<style>
+  :root { --gap: clamp(12px, 3.08vw, 32px); }
+  body { margin: 0; padding: var(--gap); font-family: sans-serif; text-align: center; background: #fff; }
+  #title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 0 0 var(--gap);
+    padding: 8px 12px;
+    min-height: clamp(48px, 10.2vw, 106px);
+    background: #77eedd;
+    color: #444466;
+    font-size: min(36px, calc((100vw - var(--gap) * 2 - 24px) / 26));
+    white-space: nowrap;
+    font-weight: bold;
+    line-height: 1.2;
+  }
+</style>
+<p id="title">不正アカウント対策のため、ご協力をお願いいたします。</p>
+<div id="captcha"></div>
+<script>
+  window.addEventListener("load", function () {
+    try {
+      AwsWafCaptcha.renderCaptcha(document.getElementById("captcha"), {
+        apiKey: "Px6SUXELV9JYrc/WRz7gqo/K67kx+wulndE3I1VuTbeDNcurAYO5dr7I4AK9TzUOe4Q3yNwrFyvSzjE8jQb81l6izxkzT52XEX2tx8PSlFmiF6/SCkBXloTpIP5m7tvX8aS1vHgPPZsUEnTfyUUAE0ACY4oWGf5CBrzU/56aaBBicGN1pjsnWt9WXi9ZPSm3WzMVi1JOFGwsYe8HmcwFA+X62uE7FbN080yJ1W2CyixSfbJm++JASh4oD1RVaS7XA3SEHcPDSFAIAHpML+6qLlOB+XAt1ZKTvr1kdWotBON95rImKlC76S7dtZ8jA+BbJ/OJYsVJiCO5k8JEs7OLDgZaS/WjFsWkiYuxv90OUpz1owOv6b7zNPZPD/tIaZ3u3VcrNzFdJyW+cRaZsp8kPMIMRd8OIR77l2zriCxRTuoIyLFxwl58H75g+1DIOpdjCZH1eUEJIXreX4pwh9A++YstPmhDyRY7lKbKHN9BRd6kBICQn4i5jaI0fsY69vnriuaYWuflrZhQ/0svAHSVSnuIUJjjCYgazlvTJDLwFt9oLwDJR9pVx1+KzTYbspThpVkV+KvkjqwcGF8j3Yi9PgW5K/KM+sCNvyEq5OPGwVe5vaPMIYQUH8xFsdMZmDPA1n+4/a7IGnjcwc4oWvCC5buoCHWQyppD1RJxT0vMRXE=_1_1",
+        dynamicWidth: true,
+        skipTitle: true,
+        defaultLocale: "ja-JP",
+        disableLanguageSelector: true,
+        onSuccess: function (token) {
+          location.href = "?token=" + encodeURIComponent(token);
+        },
+        onError: captchaFail
+      });
+    } catch (e) {
+      captchaFail(e);
+    }
+  });
+</script>
+
+<script>
+(function () {
+  var KEYS = ["wafFetchLog", "wafVerifyLog", "wafVerifyFields",
+              "wafVerifyFix", "wafVerifyBody", "wafFlowBLog",
+              "wafVerifyStatuses"];
+  try {
+    if (!/[?&](token|error)=/.test(location.search)) {
+      for (var k = 0; k < KEYS.length; k++) {
+        sessionStorage.removeItem(KEYS[k]);
+      }
+    }
+  } catch (e) { /* sessionStorage が使えない環境では記録しない */ }
+  if (!window.fetch || window.__wafVerifyFetchWrapped) { return; }
+  window.__wafVerifyFetchWrapped = true;
+  var origFetch = window.fetch;
+  var EXPECTED_FIELDS = ["state", "key", "hmac_tag", "client_solution",
+                         "metrics", "goku_props", "api_key", "locale"];
+  function ssArr(key) {
+    try {
+      var v = JSON.parse(sessionStorage.getItem(key) || "[]");
+      return (v && typeof v.length === "number") ? v : [];
+    } catch (e) { return []; }
+  }
+  function ssSave(key, value) {
+    try { sessionStorage.setItem(key, JSON.stringify(value)); }
+    catch (e) { /* 記録できなくても認証の動作は妨げない */ }
+  }
+  function notify() {
+    if (window.__wafRenderVerifyStatus) {
+      try { window.__wafRenderVerifyStatus(); } catch (e) {}
+    }
+  }
+  function recordFetch(entry) {
+    var arr = ssArr("wafFetchLog");
+    arr.push(entry);
+    if (arr.length > 30) { arr = arr.slice(arr.length - 30); }
+    ssSave("wafFetchLog", arr);
+    notify();
+  }
+  function recordVerify(status, message) {
+    recordFetch("verify: " + status);
+    var arr = ssArr("wafVerifyLog");
+    arr.push({status: String(status),
+              message: message ? String(message) : ""});
+    if (arr.length > 10) { arr = arr.slice(arr.length - 10); }
+    ssSave("wafVerifyLog", arr);
+    notify();
+  }
+  function fieldState(obj, name) {
+    if (!obj || typeof obj !== "object" || !(name in obj)) {
+      return "欠落";
+    }
+    var v = obj[name];
+    if (v === undefined) { return "空(undefined)"; }
+    if (v === null) { return "空(null)"; }
+    if (typeof v === "string" && v.length === 0) { return "空(空文字)"; }
+    if (Object.prototype.toString.call(v) === "[object Array]" &&
+        v.length === 0) { return "空(空配列)"; }
+    if (typeof v === "object" && Object.keys(v).length === 0) {
+      return "空(空オブジェクト)";
+    }
+    return "あり";
+  }
+  function describeBodyObject(obj) {
+    var parts = [];
+    for (var i = 0; i < EXPECTED_FIELDS.length; i++) {
+      var name = EXPECTED_FIELDS[i];
+      parts.push(name + "=" + fieldState(obj, name));
+      if (name === "metrics") {
+        var m = obj ? obj.metrics : null;
+        parts.push("metrics.solve_time_millis=" +
+          ((m && typeof m === "object")
+            ? fieldState(m, "solve_time_millis") : "欠落"));
+      }
+    }
+    return parts.join(", ");
+  }
+  function describeBody(body) {
+    if (body === undefined || body === null) { return "ボディなし"; }
+    if (typeof body === "string") {
+      try { return describeBodyObject(JSON.parse(body)); }
+      catch (e) {
+        return "JSON として読めない文字列 (長さ " + body.length + ")";
+      }
+    }
+    return "未対応の形式のボディ (" +
+      Object.prototype.toString.call(body) + ")";
+  }
+  function recordVerifyFields(text) {
+    try { sessionStorage.setItem("wafVerifyFields", text); }
+    catch (e) { /* 記録できなくても認証の動作は妨げない */ }
+    notify();
+  }
+  function captureVerifyFields(input, init) {
+    try {
+      if (init && typeof init === "object" && "body" in init) {
+        recordVerifyFields(describeBody(init.body));
+        return;
+      }
+      if (input && typeof input === "object" &&
+          typeof input.clone === "function") {
+        input.clone().text().then(function (text) {
+          var desc;
+          try { desc = describeBodyObject(JSON.parse(text)); }
+          catch (e) {
+            desc = "JSON として読めない文字列 (長さ " +
+              text.length + ")";
+          }
+          recordVerifyFields(desc);
+        }, function () { /* 読めなければ記録しない */ });
+      }
+    } catch (e) { /* 記録できなくても認証の動作は妨げない */ }
+  }
+  function recordVerifyFix(state) {
+    try { sessionStorage.setItem("wafVerifyFix", state); }
+    catch (e) { /* 記録できなくても認証の動作は妨げない */ }
+    notify();
+  }
+  function recordVerifyBody(text) {
+    // 実際に送信した /verify のリクエストボディ全文 (補正後) を
+    // 残す。400 が続く場合に全文を持ち帰って解析するため。
+    var arr = ssArr("wafVerifyBody");
+    arr.push(String(text));
+    if (arr.length > 5) { arr = arr.slice(arr.length - 5); }
+    ssSave("wafVerifyBody", arr);
+    notify();
+  }
+  function recordFlowB(endpoint, status, hasToken) {
+    // フロー B (統合フロー) の応答に token キーが含まれていたかを
+    // 記録する (V2323)。**値そのものは記録しない** (有無だけ)。
+    // hasToken: true = 含まれていた / false = 含まれていなかった /
+    // null = 判定できなかった (JSON として読めなかった等)。
+    var arr = ssArr("wafFlowBLog");
+    arr.push({endpoint: String(endpoint), status: String(status),
+              hasToken: hasToken});
+    if (arr.length > 10) { arr = arr.slice(arr.length - 10); }
+    ssSave("wafFlowBLog", arr);
+    notify();
+  }
+  function hasTokenKey(text) {
+    // 応答 JSON に token キーがあるかだけを返す (値は見ない)。
+    if (!text) { return null; }
+    var obj;
+    try { obj = JSON.parse(text); }
+    catch (e) { return null; }
+    if (!obj || typeof obj !== "object") { return null; }
+    return ("token" in obj) ? true : false;
+  }
+  function captureFlowB(endpoint, resp) {
+    // mp_verify / voucher の応答を clone で読み、token キーの
+    // 有無だけを記録する。SDK 本体の読み取りには干渉しない
+    // (clone は SDK のハンドラより先に作り、消費は clone 側のみ)。
+    var done = false;
+    var finish = function (hasToken) {
+      if (done) { return; }
+      done = true;
+      recordFlowB(endpoint, resp.status, hasToken);
+    };
+    try {
+      resp.clone().text().then(function (text) {
+        finish(hasTokenKey(text));
+      }, function () { finish(null); });
+    } catch (e) { finish(null); }
+    // clone の読み取りが万一終わらない場合の保険 (記録だけの問題)。
+    setTimeout(function () { finish(null); }, 3000);
+  }
+  function fixGokuProps(text) {
+    // 公式フローでは goku_props は「null でキーあり」が正規の形
+    // (公式ページの renderCaptcha オプションに key/iv/context が
+    // 無いため、SDK は goku_props: null を送る)。キー自体が欠落
+    // している場合のみ null を追加して公式フローの形式に揃える。
+    // 他のフィールドには一切触らない。戻り値は {text, state} で、
+    // state は「補正した/しなかった」をユーザーに見せる文言。
+    var notJson = {
+      text: text,
+      state: "goku_props の補正なし " +
+        "(ボディが JSON オブジェクトとして読めませんでした)" };
+    var obj;
+    try { obj = JSON.parse(text); }
+    catch (e) { return notJson; }
+    if (!obj || typeof obj !== "object" ||
+        Object.prototype.toString.call(obj) !== "[object Object]") {
+      return notJson;
+    }
+    if ("goku_props" in obj) {
+      return { text: text,
+               state: "goku_props の補正なし " +
+                 "(最初から含まれていました)" };
+    }
+    obj.goku_props = null;
+    return { text: JSON.stringify(obj),
+             state: "goku_props を補正しました " +
+               "(欠落していたため null を追加して送信)" };
+  }
+  function attachRecording(promise) {
+    // /verify 専用: 応答 (ステータス + message) と reject を記録
+    // する。応答本文を読むのは clone 側だけで、SDK 本体の読み
+    // 取りには干渉しない。
+    return promise.then(function (resp) {
+      var done = false;
+      var finish = function (message, hasToken) {
+        if (done) { return; }
+        done = true;
+        recordVerify(resp.status, message);
+        // フロー B は /verify (JSON) を使うこともあるため、
+        // token キーの有無も併せて記録する (V2323、値は見ない)。
+        recordFlowB("verify", resp.status, hasToken);
+      };
+      try {
+        resp.clone().text().then(function (text) {
+          finish(extractMessage(text), hasTokenKey(text));
+        }, function () { finish("", null); });
+      } catch (e) { finish("", null); }
+      // clone の読み取りが万一終わらない場合の保険。記録だけの
+      // 問題で、SDK への応答の返却は遅らせない。
+      setTimeout(function () { finish("", null); }, 3000);
+      return resp;
+    }, function (err) {
+      var label = "通信エラー (" +
+        (err && err.message ? err.message : String(err)) + ")";
+      recordVerify(label, "");
+      recordFlowB("verify", label, null);
+      throw err;
+    });
+  }
+  function callOrig(self, input, init) {
+    if (init === undefined) { return origFetch.call(self, input); }
+    return origFetch.call(self, input, init);
+  }
+  function handleVerify(input, init, self) {
+    // フィールド内訳の記録 (従来通り、値そのものは記録しない)
+    captureVerifyFields(input, init);
+    if (init && typeof init === "object" &&
+        typeof init.body === "string") {
+      var r = fixGokuProps(init.body);
+      recordVerifyFix(r.state);
+      recordVerifyBody(r.text);
+      if (r.text !== init.body) {
+        var newInit = {};
+        for (var k in init) {
+          if (Object.prototype.hasOwnProperty.call(init, k)) {
+            newInit[k] = init[k];
+          }
+        }
+        newInit.body = r.text;
+        return attachRecording(origFetch.call(self, input, newInit));
+      }
+      return attachRecording(callOrig(self, input, init));
+    }
+    if (input && typeof input === "object" &&
+        typeof input.clone === "function" &&
+        !(init && typeof init === "object" && "body" in init)) {
+      // Request オブジェクト形式: ボディを読んでから補正を判定
+      // する (読むのは clone 側で、本体はまだ消費されていない)。
+      return input.clone().text().then(function (text) {
+        var r2 = fixGokuProps(text);
+        recordVerifyFix(r2.state);
+        recordVerifyBody(r2.text);
+        if (r2.text !== text) {
+          try {
+            var newReq = new Request(input, { body: r2.text });
+            return attachRecording(origFetch.call(self, newReq));
+          } catch (e) { /* 作り直せなければ元のまま送る */ }
+        }
+        return attachRecording(callOrig(self, input, init));
+      }, function () {
+        return attachRecording(callOrig(self, input, init));
+      });
+    }
+    return attachRecording(callOrig(self, input, init));
+  }
+  function endpointName(url) {
+    var path = url.split("?")[0].split("#")[0];
+    var segs = path.split("/");
+    for (var i = segs.length - 1; i >= 0; i--) {
+      if (segs[i]) { return segs[i]; }
+    }
+    return "(unknown)";
+  }
+  function extractMessage(text) {
+    if (!text) { return ""; }
+    try {
+      var obj = JSON.parse(text);
+      if (obj && typeof obj.message === "string" && obj.message) {
+        return obj.message.slice(0, 200);
+      }
+    } catch (e) { /* JSON でなければ本文冒頭を使う */ }
+    return text.slice(0, 200);
+  }
+  window.fetch = function (input, init) {
+    var url = "";
+    try {
+      url = (typeof input === "string") ? input
+        : (input && input.url) ? input.url : String(input);
+    } catch (e) { url = ""; }
+    var endpoint = "";
+    if (url.indexOf("awswaf.com") !== -1) {
+      endpoint = endpointName(url);
+    }
+    if (endpoint === "verify") {
+      // /verify はボディの補正判定 (goku_props) が要るため、
+      // 送信前に横取りして handleVerify に任せる。
+      return handleVerify(input, init, this);
+    }
+    var result = origFetch.apply(this, arguments);
+    if (url.indexOf("awswaf.com") === -1) { return result; }
+    return result.then(function (resp) {
+      recordFetch(endpoint + ": " + resp.status);
+      if (endpoint === "mp_verify" || endpoint === "voucher") {
+        captureFlowB(endpoint, resp);
+      }
+      return resp;
+    }, function (err) {
+      var label = "通信エラー (" +
+        (err && err.message ? err.message : String(err)) + ")";
+      recordFetch(endpoint + ": " + label);
+      if (endpoint === "mp_verify" || endpoint === "voucher") {
+        recordFlowB(endpoint, label, null);
+      }
+      throw err;
+    });
+  };
+})();
+</script>
+
+<div id="waf-token-box" style="display:none; margin: 16px auto; max-width: 640px; text-align: left;">
+  <p style="font-weight: bold; font-size: 1.1em;">✅ 認証が解けました。下の文字列 (トークン) をコピーして、Discord の「トークンを貼る」ボタンに貼ってください。</p>
+  <textarea id="waf-token-value" readonly rows="4" style="width: 100%; box-sizing: border-box; font-size: 13px; word-break: break-all;"></textarea>
+  <p><button id="waf-token-copy" type="button" style="font-size: 1em; padding: 8px 16px;">トークンをコピー</button>
+  <span id="waf-token-copied" style="display:none;">コピーしました</span></p>
+  <p style="color: #666; font-size: 0.9em;">うまくいかない場合は、このページのアドレスバーに表示されているアドレス全体 (?token=... を含む) をコピーして貼っても進められます。</p>
+</div>
+<div id="waf-auto-token-box" style="display:none; margin: 16px auto; max-width: 640px; text-align: left; cursor: pointer; border: 2px solid #4caf50; border-radius: 8px; padding: 12px;">
+  <p style="font-weight: bold; font-size: 1.1em;">🔑 自動で取得できたトークン</p>
+  <p>パズルを解く前に、裏側の自動処理 (統合フロー) でトークンが取得できました。下の文字列 (トークン) をコピーして、Discord の「トークンを貼る」ボタンに貼ってください。パズルを解く必要はありません。<strong>この枠全体をタップしてもコピーできます。</strong></p>
+  <textarea id="waf-auto-token-value" readonly rows="4" style="width: 100%; box-sizing: border-box; font-size: 13px; word-break: break-all;"></textarea>
+  <p><button id="waf-auto-token-copy" type="button" style="font-size: 1.15em; padding: 14px 20px; width: 100%; box-sizing: border-box;">トークンをコピー</button>
+  <span id="waf-auto-token-copied" style="display:none;">コピーしました</span></p>
+</div>
+<div id="waf-error-box" style="display:none; margin: 16px auto; max-width: 640px; text-align: left;">
+  <p style="font-weight: bold;">⚠️ 認証でエラーが発生しました。</p>
+  <p id="waf-error-value" style="word-break: break-all;"></p>
+  <p id="waf-verify-status" style="word-break: break-all; font-weight: bold;"></p>
+  <p id="waf-verify-fields" style="word-break: break-all; font-size: 0.9em;"></p>
+  <p id="waf-fetch-log" style="word-break: break-all; font-size: 0.9em;"></p>
+  <p id="waf-flowb-status" style="word-break: break-all; font-size: 0.9em;"></p>
+  <p id="waf-verify-fix" style="word-break: break-all; font-weight: bold;"></p>
+  <details id="waf-verify-body-details" style="display:none; margin-top: 8px;">
+    <summary>verify リクエストボディ全文 (診断用・タップで開く)</summary>
+    <textarea id="waf-verify-body" readonly rows="8" style="width: 100%; box-sizing: border-box; font-size: 11px; word-break: break-all;"></textarea>
+    <p><button id="waf-verify-body-copy" type="button">ボディ全文をコピー</button>
+    <span id="waf-verify-body-copied" style="display:none;">コピーしました</span></p>
+  </details>
+  <p>Discord に戻って、もう一度リンクを開き直してください。その際、この「verify HTTP ステータス」の数字と message の文言、「verify 送信フィールド」と「goku_props 補正」の内容も一緒に教えてください。うまくいかない場合は上の「verify リクエストボディ全文」をコピーして共有してください。</p>
+</div>
+<p id="waf-howto" style="max-width: 640px; margin: 16px auto; text-align: left; color: #444;">手順: 表示される画像認証を解いてください。解けると、このページに文字列 (トークン) が表示されます。その文字列をコピーして、Discord の「トークンを貼る」ボタンに貼ると処理が進みます。</p>
+<script>
+(function () {
+  function qs(name) {
+    var m = new RegExp("[?&]" + name + "=([^&]*)").exec(location.search);
+    return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : null;
+  }
+  var token = qs("token");
+  var error = qs("error");
+  function ssGet(key, fallback) {
+    try {
+      var v = sessionStorage.getItem(key);
+      return v ? JSON.parse(v) : fallback;
+    } catch (e) { return fallback; }
+  }
+  function renderVerifyStatus() {
+    var el = document.getElementById("waf-verify-status");
+    if (el) {
+      var vlog = ssGet("wafVerifyLog", []);
+      if (!vlog.length) { el.textContent = ""; }
+      else {
+        var last = vlog[vlog.length - 1];
+        var line = "verify HTTP ステータス: " + last.status +
+          " / message: " +
+          (last.message ? last.message : "(本文なし・読めず)");
+        if (vlog.length > 1) {
+          var sts = [];
+          for (var i = 0; i < vlog.length; i++) {
+            sts.push(vlog[i].status);
+          }
+          line += " (試行 " + vlog.length + " 回: " +
+            sts.join(", ") + ")";
+        }
+        el.textContent = line;
+      }
+    }
+    var fel = document.getElementById("waf-verify-fields");
+    if (fel) {
+      var fields = "";
+      try { fields = sessionStorage.getItem("wafVerifyFields") || ""; }
+      catch (e) { fields = ""; }
+      fel.textContent = fields
+        ? ("verify 送信フィールド: " + fields) : "";
+    }
+    var lel = document.getElementById("waf-fetch-log");
+    if (lel) {
+      var flog = ssGet("wafFetchLog", []);
+      lel.textContent = flog.length
+        ? ("AWS への送信記録 (順番どおり): " + flog.join(" → "))
+        : "";
+    }
+    var bel = document.getElementById("waf-flowb-status");
+    if (bel) {
+      var blog = ssGet("wafFlowBLog", []);
+      if (!blog.length) {
+        bel.textContent =
+          "統合フロー: まだ応答が記録されていません (未確定)";
+      } else {
+        var foundEp = "";
+        for (var bi = 0; bi < blog.length; bi++) {
+          if (blog[bi] && blog[bi].hasToken === true) {
+            foundEp = blog[bi].endpoint || "";
+          }
+        }
+        if (foundEp) {
+          bel.textContent = "統合フロー: token 取得あり (" +
+            foundEp + " の応答に token が含まれていました)";
+        } else {
+          bel.textContent = "統合フロー: token 取得なし " +
+            "(記録された応答 " + blog.length +
+            " 件に token は含まれていませんでした・未確定)";
+        }
+      }
+    }
+    var xel = document.getElementById("waf-verify-fix");
+    if (xel) {
+      var fixText = "";
+      try { fixText = sessionStorage.getItem("wafVerifyFix") || ""; }
+      catch (e) { fixText = ""; }
+      xel.textContent = fixText;
+    }
+    var bdet = document.getElementById("waf-verify-body-details");
+    var barea = document.getElementById("waf-verify-body");
+    if (bdet && barea) {
+      var bodies = ssGet("wafVerifyBody", []);
+      if (bodies.length) {
+        var bparts = [];
+        for (var j = 0; j < bodies.length; j++) {
+          bparts.push("--- 試行 " + (j + 1) + " ---\n" + bodies[j]);
+        }
+        barea.value = bparts.join("\n\n");
+        bdet.style.display = "block";
+      } else {
+        bdet.style.display = "none";
+      }
+    }
+  }
+  window.__wafRenderVerifyStatus = renderVerifyStatus;
+  try {
+    if (token) { sessionStorage.setItem("wafCaptchaToken", token); }
+    else { token = sessionStorage.getItem("wafCaptchaToken"); }
+  } catch (e) { /* sessionStorage が使えない環境では URL の表示のみ */ }
+  function show() {
+    if (token) {
+      var box = document.getElementById("waf-token-box");
+      var area = document.getElementById("waf-token-value");
+      if (box && area) {
+        area.value = token;
+        document.body.insertBefore(box, document.body.firstChild);
+        box.style.display = "block";
+        var cap = document.getElementById("captcha");
+        if (cap) { cap.style.display = "none"; }
+        var title = document.getElementById("title");
+        if (title) { title.style.display = "none"; }
+        var howto = document.getElementById("waf-howto");
+        if (howto) { howto.style.display = "none"; }
+        var btn = document.getElementById("waf-token-copy");
+        if (btn) {
+          btn.addEventListener("click", function () {
+            area.select();
+            var done = function () {
+              document.getElementById("waf-token-copied").style.display = "inline";
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(area.value).then(done, function () {
+                document.execCommand("copy"); done();
+              });
+            } else {
+              document.execCommand("copy"); done();
+            }
+          });
+        }
+      }
+    } else if (error) {
+      var ebox = document.getElementById("waf-error-box");
+      var ev = document.getElementById("waf-error-value");
+      if (ebox && ev) { ev.textContent = error; ebox.style.display = "block"; }
+      renderVerifyStatus();
+    }
+  }
+  var bodyCopyBtn = document.getElementById("waf-verify-body-copy");
+  if (bodyCopyBtn) {
+    bodyCopyBtn.addEventListener("click", function () {
+      var area = document.getElementById("waf-verify-body");
+      if (!area) { return; }
+      area.select();
+      var done = function () {
+        var s = document.getElementById("waf-verify-body-copied");
+        if (s) { s.style.display = "inline"; }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(area.value).then(done, function () {
+          document.execCommand("copy"); done();
+        });
+      } else {
+        document.execCommand("copy"); done();
+      }
+    });
+  }
+  // フロー B (統合フロー、V2322 解析) が裏側でトークンを取得すると、
+  // document.cookie に aws-waf-token としてページのドメインへ保存
+  // される (成功時のみ書かれる)。保存されたらパズルとは別枠の
+  // ボックスに全文を表示する。HttpOnly で付いていたら読めない
+  // ので、その場合は何も出ない (従来通りパズル経路で進める)。
+  // v6 (V2328) では、早期スクリプトが退避した sessionStorage の
+  // トークンを最優先で読み、再読み込み直後でも即座に表示する。
+  function decodeTokenValue(v) {
+    if (!v) { return null; }
+    try { v = decodeURIComponent(v); } catch (e) { /* そのまま使う */ }
+    return v || null;
+  }
+  function readWafCookieToken() {
+    var c = "";
+    try { c = document.cookie || ""; } catch (e) { return null; }
+    var parts = c.split(";");
+    for (var i = 0; i < parts.length; i++) {
+      var part = parts[i].trim();
+      var eq = part.indexOf("=");
+      if (eq === -1) { continue; }
+      if (part.substring(0, eq) !== "aws-waf-token") { continue; }
+      var v = part.substring(eq + 1);
+      if (!v) { return null; }
+      return decodeTokenValue(v);
+    }
+    return null;
+  }
+  // v6 (V2328): ページ先頭の早期スクリプトが Cookie 書き込みの
+  // 瞬間に退避したトークン (sessionStorage の wafAutoToken) を
+  // 読む。リロードを跨いで残るため、再読み込み直後の描画でも
+  // SDK の読み込みを待たずに即座に表示できる。
+  function readCapturedAutoToken() {
+    var v = null;
+    try { v = sessionStorage.getItem("wafAutoToken"); }
+    catch (e) { v = null; }
+    return decodeTokenValue(v);
+  }
+  var autoTokenShown = false;
+  function checkAutoToken() {
+    if (autoTokenShown) { return true; }
+    var t = readCapturedAutoToken();
+    if (!t) {
+      t = readWafCookieToken();
+      if (t) {
+        // Cookie で見つけた場合も退避しておく (以降のリロードで
+        // 即座に表示できるように)。
+        try { sessionStorage.setItem("wafAutoToken", t); }
+        catch (e) { /* 保存できなくても表示は続ける */ }
+      }
+    }
+    if (!t) { return false; }
+    autoTokenShown = true;
+    var box = document.getElementById("waf-auto-token-box");
+    var area = document.getElementById("waf-auto-token-value");
+    if (box && area) {
+      area.value = t;
+      document.body.insertBefore(box, document.body.firstChild);
+      box.style.display = "block";
+      var cap = document.getElementById("captcha");
+      if (cap) { cap.style.display = "none"; }
+      var title = document.getElementById("title");
+      if (title) { title.style.display = "none"; }
+      var howto = document.getElementById("waf-howto");
+      if (howto) { howto.style.display = "none"; }
+    }
+    return true;
+  }
+  // v6 (V2328): コピーはボタンだけでなくボックス全体のタップ
+  // でも行う。ページがリロードされやすい環境でも、表示直後の
+  // 大きな面のどこかを押せばコピーできるようにするため。
+  function copyAutoToken() {
+    var area = document.getElementById("waf-auto-token-value");
+    if (!area || !area.value) { return; }
+    try { area.select(); } catch (e) {}
+    var done = function () {
+      var s = document.getElementById("waf-auto-token-copied");
+      if (s) { s.style.display = "inline"; }
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(area.value).then(done, function () {
+        try { document.execCommand("copy"); } catch (e) {}
+        done();
+      });
+    } else {
+      try { document.execCommand("copy"); } catch (e) {}
+      done();
+    }
+  }
+  var autoCopyBtn = document.getElementById("waf-auto-token-copy");
+  if (autoCopyBtn) {
+    autoCopyBtn.addEventListener("click", copyAutoToken);
+  }
+  var autoBox = document.getElementById("waf-auto-token-box");
+  if (autoBox) {
+    autoBox.addEventListener("click", function (ev) {
+      // テキストエリア自体のタップは手動選択のために残す
+      var area = document.getElementById("waf-auto-token-value");
+      if (area && ev && ev.target === area) { return; }
+      copyAutoToken();
+    });
+  }
+  // このスクリプトの実行時点 (load 相当) で 1 回確認し、無ければ
+  // 1 秒間隔で最大 120 回まで確認する。見つかったら止める。
+  if (!checkAutoToken()) {
+    var autoTries = 0;
+    var autoTimer = setInterval(function () {
+      autoTries++;
+      if (checkAutoToken() || autoTries >= 120) {
+        clearInterval(autoTimer);
+      }
+    }, 1000);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", show);
+  } else { show(); }
+  window.addEventListener("load", show);
+})();
+</script>
